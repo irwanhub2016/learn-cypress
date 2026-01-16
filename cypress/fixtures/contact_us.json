@@ -1,0 +1,6 @@
+{
+    "name": "John Doe",
+    "email": "johndoe@example.com",
+    "subject": "Feedback on Website",
+    "message": "This is a sample message for automation testing using Cypress fixtures."
+}
